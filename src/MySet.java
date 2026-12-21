@@ -64,7 +64,7 @@ public class MySet<E> implements Set<E> {
         return true;
     }
 
-    // เช้คว่าเซตที่เพิ่มมา c to o ว่าunion บ่
+    // เช้คว่าเซตปัจจุบันมีสมาชิกทั้งหมดใน Coll c บ่
     @Override
     public boolean containsAll(Collection<?> c) {
         for (Object o : c) {
@@ -101,7 +101,7 @@ public class MySet<E> implements Set<E> {
         return changed;
     }
 
-    // ลบที่มัน union กัน
+    // ลบบตัวที่อยู่ใน Coll c ออก
     @Override
     public boolean removeAll(Collection<?> c) {
         boolean changed = false;
